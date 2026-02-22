@@ -1,0 +1,5 @@
+{
+  "name": "Quiz de Programação - Funções",
+  "description": "Um quiz interativo para testar conhecimentos sobre funções, seus outputs e parâmetros a partir de um ficheiro CSV.",
+  "requestFramePermissions": []
+}
